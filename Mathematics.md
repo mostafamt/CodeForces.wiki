@@ -8,4 +8,4 @@ CODE :[https://csacademy.com/submission/1646196/](https://csacademy.com/submissi
 ## Combinatorics :
 1- CS - https://csacademy.com/contest/round-83/task/license-plates/ <br>
 PROBLEM :[https://csacademy.com/contest/round-83/task/license-plates/](https://csacademy.com/contest/round-83/task/license-plates/)<br>
-CODE :
+CODE : [https://csacademy.com/submission/1647384/](https://csacademy.com/submission/1647384/)
